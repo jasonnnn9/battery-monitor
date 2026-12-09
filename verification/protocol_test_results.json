@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-08",
+  "rerun_verified_date": "2026-12-09",
+  "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+  "compiler": "Arm GCC 15.2.1-1.1 (arm-none-eabi-g++)",
+  "flags": "-std=c++14 -Wall -Wextra -Werror -I Protocol -fsyntax-only",
+  "total_static_assertions": 56,
+  "suites": [
+    {
+      "test_file": "iot/esp01s/tests/telemetry_test.cpp",
+      "static_assertions": 27,
+      "command": "arm-none-eabi-g++ -std=c++14 -Wall -Wextra -Werror -I Protocol -fsyntax-only iot/esp01s/tests/telemetry_test.cpp",
+      "exit_code": 0,
+      "status": "passed"
+    },
+    {
+      "test_file": "iot/esp01s/tests/control_test.cpp",
+      "static_assertions": 29,
+      "command": "arm-none-eabi-g++ -std=c++14 -Wall -Wextra -Werror -I Protocol -fsyntax-only iot/esp01s/tests/control_test.cpp",
+      "exit_code": 0,
+      "status": "passed"
+    }
+  ],
+  "results": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "acf231",
+        "wall_time_seconds": 2.1164944,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "chunk_id": "694323",
+        "wall_time_seconds": 2.0803938,
+        "exit_code": 0,
+        "original_token_count": 0,
+        "output": ""
+      }
+    }
+  ]
+}

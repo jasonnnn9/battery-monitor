@@ -1,0 +1,73 @@
+[
+  {
+    "repo_path": "iot/esp01s/BatteryMonitorThinger/BatteryMonitorThinger.ino",
+    "archive_path": "battery-monitor/iot/esp01s/BatteryMonitorThinger/BatteryMonitorThinger.ino",
+    "sha256": "2d9199bd64d989f122c13d7a952eee189f5d003b7f134a0bfdead5d10131bdf0",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/BatteryMonitorThinger/telemetry.h",
+    "archive_path": "battery-monitor/iot/esp01s/BatteryMonitorThinger/telemetry.h",
+    "sha256": "1bf01d9e0cbd7a879ea1a83c538db45b05f639fe87ae33d8bdd24923ac1f46ec",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/BatteryMonitorThinger/protection.h",
+    "archive_path": "battery-monitor/iot/esp01s/BatteryMonitorThinger/protection.h",
+    "sha256": "685208c15fef294d6a8892b0e7846af96f6e9b4bab8312662db5bfd311351854",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/tests/telemetry_test.cpp",
+    "archive_path": "battery-monitor/iot/esp01s/tests/telemetry_test.cpp",
+    "sha256": "254ec36befaba02b07e87707060dbe631df759cb5583bd3fa98da46338ef0e46",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/tests/control_test.cpp",
+    "archive_path": "battery-monitor/iot/esp01s/tests/control_test.cpp",
+    "sha256": "8237c64ebada6722b9dfc70a9ab095626b845b6453a4b09620465b4b6a81305b",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/platformio.ini",
+    "archive_path": "battery-monitor/iot/esp01s/platformio.ini",
+    "sha256": "2cd0492e1c1238b9bfdae6085af20a2f791c11caedbc07c5ddaaf7d893f7fc68",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/pio_config.py",
+    "archive_path": "battery-monitor/iot/esp01s/pio_config.py",
+    "sha256": "bcac127ffba816ffd8a92cdc477426e8315f7ebaebd93121325b0ac588b4c646",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "iot/esp01s/build.ps1",
+    "archive_path": "battery-monitor/iot/esp01s/build.ps1",
+    "sha256": "eee9aed95cb1a860a881951cc8637d14a747ebb4c3ee32369a384571999c1639",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "Protocol/bms_control.h",
+    "archive_path": "battery-monitor/Protocol/bms_control.h",
+    "sha256": "fb11ca28af7f75255037628b333abcc7a24ed39303f383ebe727790e894cef1d",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "unaltered source"
+  },
+  {
+    "repo_path": "Hardware/esp8266/esp8266.c",
+    "archive_path": "STM32_integration/esp8266_active_bridge_excerpt.c.txt",
+    "sha256": "4faed36611cf86c278483823d2807645c17d22a117033443fc838735b79d4783",
+    "active_bridge_excerpt_sha256": "ed7074409cf7a9b8fe992e6f039225e9e64086bd5029ba9419b544148c628b13",
+    "firmware_commit": "01b831988fcc839ade55801c9a521c82b8bb66da",
+    "kind": "full STM32 UART bridge source; active_bridge_excerpt_sha256 corresponds to the active ESP8266_THINGER_BRIDGE=1 conditional branch excerpt"
+  }
+]

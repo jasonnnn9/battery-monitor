@@ -1,0 +1,75 @@
+{
+  "project": "IoT-Enabled Smart Battery Management System (BMS) for Renewable Energy Storage",
+  "course": "EEE414 Capstone Project II — Group 7, Xiamen University Malaysia",
+  "verification_date_myt": "2026-12-09",
+  "hardware_configuration": {
+    "carrier_pcb": "V9 custom 2-layer PCB (1307712A_Y874_251119, 9 x 15 cm)",
+    "mcu": "STM32F103C8T6 (commit 01b831988fcc839ade55801c9a521c82b8bb66da, Arm GCC 15.2.1-1.1)",
+    "gateway": "ESP-01S (firmware bms-control-v1.1.2-ota, ESP8266 Arduino Core 3.1.2, Thinger.io 2.49.0)",
+    "battery_under_test": "Single-cell 18650 Li-ion, 3.7 V, 2200 mAh (jumpered directly to V9 VCC/GND rail)",
+    "test_load": "10 W, 50 ohm +/-5% cement resistor switched via Songle SRD-05VDC-SL-C relay (PA12) and INA219 0.1 ohm shunt (PA3/PA4)",
+    "temperature_sensor": "On-board TO-92 DS18B20 (U10, PA8 1-Wire with 4.7 kohm pull-up)",
+    "cooling_fan": "SANONDA KF4010MS5 (5 V DC, 0.14 A) switched via auxiliary relay module (PB5)"
+  },
+  "continuous_telemetry_stability": {
+    "total_continuous_uptime_ms": 4348481,
+    "total_continuous_uptime_minutes": 72.475,
+    "total_valid_frames": 2147,
+    "total_rejected_frames": 0,
+    "uart_frame_acceptance_percent": 100.0,
+    "timed_window_delta_ms": 1824814,
+    "timed_window_delta_frames": 912,
+    "mean_effective_telemetry_interval_ms": 2000.893,
+    "wifi_rssi_range_dbm": [-41, -38]
+  },
+  "paired_local_remote_observations": [
+    {"index": 1,  "state": "L:OFF", "oled_v": 3.94, "cloud_v": 3.925, "oled_ma": 0,  "cloud_ma": 0,  "oled_c": 26, "cloud_c": 26, "oled_pct": 93, "cloud_pct": 93, "sequence": 962,  "sample_age_ms": 1295},
+    {"index": 2,  "state": "L:OFF", "oled_v": 3.94, "cloud_v": 3.937, "oled_ma": 0,  "cloud_ma": 0,  "oled_c": 26, "cloud_c": 26, "oled_pct": 93, "cloud_pct": 93, "sequence": 973,  "sample_age_ms": 359},
+    {"index": 3,  "state": "L:OFF", "oled_v": 3.94, "cloud_v": 3.941, "oled_ma": 0,  "cloud_ma": 0,  "oled_c": 26, "cloud_c": 26, "oled_pct": 93, "cloud_pct": 93, "sequence": 999,  "sample_age_ms": 212},
+    {"index": 4,  "state": "L:OFF", "oled_v": 3.94, "cloud_v": 3.925, "oled_ma": 0,  "cloud_ma": 0,  "oled_c": 26, "cloud_c": 26, "oled_pct": 93, "cloud_pct": 93, "sequence": 1004, "sample_age_ms": 1403},
+    {"index": 5,  "state": "L:OFF", "oled_v": 3.94, "cloud_v": 3.933, "oled_ma": 0,  "cloud_ma": 0,  "oled_c": 26, "cloud_c": 26, "oled_pct": 93, "cloud_pct": 93, "sequence": 1008, "sample_age_ms": 876},
+    {"index": 6,  "state": "L:ON",  "oled_v": 3.78, "cloud_v": 3.792, "oled_ma": 76, "cloud_ma": 76, "oled_c": 27, "cloud_c": 27, "oled_pct": 90, "cloud_pct": 90, "sequence": 1354, "sample_age_ms": 1228},
+    {"index": 7,  "state": "L:ON",  "oled_v": 3.78, "cloud_v": 3.775, "oled_ma": 76, "cloud_ma": 75, "oled_c": 27, "cloud_c": 27, "oled_pct": 90, "cloud_pct": 89, "sequence": 1357, "sample_age_ms": 1794},
+    {"index": 8,  "state": "L:ON",  "oled_v": 3.78, "cloud_v": 3.792, "oled_ma": 76, "cloud_ma": 72, "oled_c": 27, "cloud_c": 27, "oled_pct": 90, "cloud_pct": 90, "sequence": 1363, "sample_age_ms": 1461},
+    {"index": 9,  "state": "L:ON",  "oled_v": 3.78, "cloud_v": 3.784, "oled_ma": 76, "cloud_ma": 76, "oled_c": 27, "cloud_c": 27, "oled_pct": 90, "cloud_pct": 90, "sequence": 1366, "sample_age_ms": 1934},
+    {"index": 10, "state": "L:ON",  "oled_v": 3.78, "cloud_v": 3.779, "oled_ma": 76, "cloud_ma": 75, "oled_c": 27, "cloud_c": 27, "oled_pct": 90, "cloud_pct": 89, "sequence": 1370, "sample_age_ms": 590}
+  ],
+  "uart_5000ms_stale_data_verification": {
+    "method": "Held STM32 NRST low while ESP-01S remained powered and connected to Thinger.io",
+    "last_fresh_frame": {"timestamp_utc": "2026-12-09T05:06:16.792Z", "sequence": 84, "sample_age_ms": 35, "data_valid": true},
+    "aging_pre_threshold": {"timestamp_utc": "2026-12-09T05:06:19.942Z", "sequence": 84, "sample_age_ms": 3400, "data_valid": true},
+    "stale_samples_omitted_fields": [
+      {"timestamp_utc": "2026-12-09T05:06:23.100Z", "sample_age_ms": 6347,  "data_valid": false},
+      {"timestamp_utc": "2026-12-09T05:06:26.293Z", "sample_age_ms": 9549,  "data_valid": false},
+      {"timestamp_utc": "2026-12-09T05:06:29.484Z", "sample_age_ms": 12918, "data_valid": false},
+      {"timestamp_utc": "2026-12-09T05:06:32.652Z", "sample_age_ms": 15880, "data_valid": false},
+      {"timestamp_utc": "2026-12-09T05:06:35.817Z", "sample_age_ms": 19054, "data_valid": false},
+      {"timestamp_utc": "2026-12-09T05:06:38.942Z", "sample_age_ms": 22205, "data_valid": false}
+    ],
+    "post_release_recovery": {"timestamp_utc": "2026-12-09T05:06:48.663Z", "sequence": 3, "sample_age_ms": 1153, "data_valid": true, "esp_rejected_frames_after_reset": 0}
+  },
+  "remote_configuration_and_power_cycle_retention": {
+    "submit_timestamp_utc": "2026-12-09T05:25:09.280Z",
+    "ack_observed_timestamp_utc": "2026-12-09T05:25:11.084Z",
+    "round_trip_ack_time_s": 1.804,
+    "request_id": 11420858,
+    "previous_limits": {"low_voltage_v": 2.5, "high_current_ma": 180, "high_temperature_c": 35, "revision": 31},
+    "applied_limits": {"low_voltage_v": 2.5, "high_current_ma": 170, "high_temperature_c": 34, "revision": 32, "request_status": "applied"},
+    "malformed_input_guard_verified": {"input_type": "string instead of 3-field numeric JSON object", "returned_error": "three_numeric_limits_required", "revision_preserved": 29},
+    "power_cycle_retention_verified_on_oled": true
+  },
+  "physical_wireless_offline_protection_and_reconnection": {
+    "method": "Powered off V9 board, removed ESP-01S module from U16 socket, re-energised board completely offline",
+    "oled_retained_cloud_limits_confirmed": "170 mA and 34 C displayed on OLED after power cycle without ESP-01S",
+    "offline_overcurrent_trip_verified": "Lowered High Current below ~78 mA load current -> immediate local PA11 LED/buzzer alarm and PA12 relay disconnection",
+    "offline_manual_s3_recovery_verified": "Restored High Current to 180 mA (and High Temp to 35 C); load remained L:OFF until local S3 press restored L:ON (3.86 V, 78 mA, 27 C)",
+    "cloud_reconnection_verified": {
+      "timestamp_utc": "2026-12-09T05:46:03.803Z",
+      "sequence": 92,
+      "data_valid": true,
+      "rejected_frames": 0,
+      "synced_protection_revision": 35,
+      "synced_limits": {"low_voltage_v": 2.5, "high_current_ma": 180, "high_temperature_c": 35}
+    }
+  }
+}
