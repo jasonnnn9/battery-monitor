@@ -158,3 +158,7 @@ The Blue Pill's green LED shares PC13 with the OLED data line. The OLED redraws 
 凭据由本机环境变量提供，不上传源码仓库。`build.ps1 -CheckOnly` 生成的占位凭据固件只能检查编译，不能烧录。完整端到端验收应确认有效帧计数递增、云端与 OLED 读数一致、设置页面仍更新及断网期间本地保护正常。
 
 Update the ESP-01S to `bms-control-v1.1.2-ota` before flashing the STM32 probe-fault firmware. The ESP uses Thinger.io OTA, and the assembled STM32 board uses ST-LINK. On a temperature probe fault, Thinger.io reports `temperature_valid=false` and omits `temperature_c` while valid voltage and current readings continue to update. See the [V9 probe disconnect and recovery procedure](iot/esp01s/README.md#串口协议).
+
+## 验证记录与测试归档
+
+软件协议断言检查、源码 SHA-256 清单以及 2026-12-09 实板与云端联调验证记录统一归档于 [verification/](verification/README.md)（所有 Wi-Fi 与 Thinger.io 凭据均已排除在版本控制之外）。
